@@ -1,0 +1,8 @@
+.env
+.env.*
+*_connection.py
+*.xlsx
+*.pdf
+*.pfx
+*.p12
+__pycache__/
